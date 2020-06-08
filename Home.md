@@ -1,9 +1,9 @@
 Following are the Use Cases Implemented
 
-User Login using JWT.
-Log A complaint against a user.
-Fetch Complaint
-Fetch Complaints By User.
-Logging is Implemented using ILogger
-API Documentation is done using the Swagger.
-Exception Handling is done and logged using ILogger.
+1. User Login using JWT.
+2. Log A complaint against a user.
+3. Fetch Complaint
+4. Fetch Complaints By User.
+5. Logging is Implemented using ILogger
+6. API Documentation is done using the Swagger.
+7. Exception Handling is done and logged using ILogger.
